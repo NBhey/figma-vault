@@ -5,6 +5,7 @@
 [![npm](https://img.shields.io/npm/v/figma-vault)](https://www.npmjs.com/package/figma-vault)
 [![CI](https://github.com/NBhey/figma-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/NBhey/figma-vault/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/npm/l/figma-vault)](LICENSE)
+[![NBhey/figma-vault MCP server](https://glama.ai/mcp/servers/NBhey/figma-vault/badges/score.svg)](https://glama.ai/mcp/servers/NBhey/figma-vault)
 [![node](https://img.shields.io/node/v/figma-vault)](package.json)
 
 **Pull a Figma frame once. Then Claude Code, Codex or any MCP agent reads it as often as it
